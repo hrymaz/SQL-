@@ -69,3 +69,4 @@ Cible la commande par son identifiant dans le `WHERE` de la modification et de l
 1. Dans MySQL, exécute tes scripts sur une base vierge dans cet ordre. Lance `schema.sql`, sélectionne la base créée, puis lance `seed.sql` et `query.sql`.
 2. Vérifie que la requête 4 affiche bien un client avec `0` commande et que la requête 7 inclut le client qui a passé exactement deux commandes.
 3. Fais un commit, pousse ton travail sur **ton dépôt GitHub** et transmets un lien accessible au formateur.
+# SQL-
